@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "503995662552",
+    "project_id": "calmo-mental-health",
+    "storage_bucket": "calmo-mental-health.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:503995662552:android:3996895c501ada3156d7ad",
+        "android_client_info": {
+          "package_name": "com.example.calmo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1ownNrkw_9bdx6Wd8X1T74ocRFvMDGhY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
