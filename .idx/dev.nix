@@ -9,7 +9,6 @@
     pkgs.jdk21
     pkgs.unzip
     pkgs.android-tools
-    pkgs.ngrok
   ];
 
   # Sets environment variables in the workspace

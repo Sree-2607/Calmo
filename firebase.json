@@ -1,1 +1,5 @@
-{"flutter":{"platforms":{"android":{"default":{"projectId":"calmo-mental-health","appId":"1:503995662552:android:3996895c501ada3156d7ad","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"calmo-mental-health","configurations":{"android":"1:503995662552:android:3996895c501ada3156d7ad","web":"1:503995662552:web:09dbff783cc7be1556d7ad"}}}}}}
+{
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}

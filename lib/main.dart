@@ -1,31 +1,28 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'firebase_options.dart';
+import 'screens/auth_gate.dart';
+import 'theme.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Firebase.initializeApp(
     options: DefaultFirebaseOptions.currentPlatform,
   );
-  runApp(const MyApp());
+
+  runApp(const CalmoApp());
 }
 
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
+class CalmoApp extends StatelessWidget {
+  const CalmoApp({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
+    return MaterialApp(
+      title: 'Calmo',
       debugShowCheckedModeBanner: false,
-      home: Scaffold(
-        backgroundColor: Colors.white,
-        body: Center(
-          child: Text(
-            '🔥 Firebase connected',
-            style: TextStyle(fontSize: 20),
-          ),
-        ),
-      ),
+      theme: CalmoTheme.lightTheme,
+      home: const AuthGate(),
     );
   }
 }
